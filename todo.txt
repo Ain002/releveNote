@@ -1,0 +1,18 @@
+- base de données :
+    - créer les tables pour les utilisateurs (login)
+    - créer les tables pour les matières
+    - créer les tables pour les notes
+    - créer les tables pour les étudiants
+
+- login :
+    - créer le formulaire de login
+    - traitement du login
+
+- notes :
+    - formulaire d'ajout de notes
+    - formulaire de suppression de notes
+    - formulaire de modification de notes
+
+- étudiants :
+    - liste des étudiants
+    - relevé de notes par étudiant
