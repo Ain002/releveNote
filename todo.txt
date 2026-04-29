@@ -14,5 +14,5 @@
     - formulaire de modification de notes
 
 - étudiants :
-    - liste des étudiants
+    - liste des étudiant
     - relevé de notes par étudiant
